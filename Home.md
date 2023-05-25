@@ -15,13 +15,14 @@ The following is all the bits and pieces I needed to implement this project:
 * 3-6V Submergible Pump 
 * 5V External Power Supply
 * MCP3008 ADC
-
-### Wiring Diagram 
-Below is a wiring diagram for all the parts:
-
 * Clear Water Tubing 
 * Water Reservoir
 * Plant 
 * Heat Shrink Wrap
 * Bread board 
 * Lots and Lots of Jumper Wires
+
+### Wiring Diagram 
+Below is a wiring diagram for all the parts:
+
+![wiring diagram](C:\Users\User\Documents\Uni\T1 23\Embedded Systems - SIT210\wiring_diagram.jpg)
