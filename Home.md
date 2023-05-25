@@ -25,4 +25,5 @@ The following is all the bits and pieces I needed to implement this project:
 ### Wiring Diagram 
 Below is a wiring diagram for all the parts:
 
-![wiring diagram](images_wiki/wiring_diagram.jpg)
+![wiring_diagram](https://github.com/zadam175/SmartSprout/assets/127597352/92940839-f140-433e-89e5-989a74c8fa3c)
+
