@@ -15,6 +15,10 @@ The following is all the bits and pieces I needed to implement this project:
 * 3-6V Submergible Pump 
 * 5V External Power Supply
 * MCP3008 ADC
+
+### Wiring Diagram 
+Below is a wiring diagram for all the parts:
+
 * Clear Water Tubing 
 * Water Reservoir
 * Plant 
