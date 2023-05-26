@@ -58,7 +58,7 @@ There were a couple of systems integrated together to allow this project to work
 
 > https://learn.microsoft.com/en-us/azure/app-service/quickstart-python?tabs=flask%2Cwindows%2Cazure-cli%2Cvscode-deploy%2Cdeploy-instructions-azportal%2Cterminal-bash%2Cdeploy-instructions-zip-azcli
 
-> As shown above, There are many ways to do it, and it is up to personal preference. I personally utilised the VSCode Azure extension to deploy the web app from VSCode. If you want to use your domain, you must purchase one, add the domain to the web app, and then update DNS records from your domain provider. Otherwise, the default can also be used. 
+> As shown above, There are many ways to do it, and it is up to personal preference. I personally utilised the VSCode Azure extension to deploy the web app from VSCode. If you want to use your domain, you must purchase one, add the domain to the web app, and then update DNS records from your domain provider. Otherwise, the default can also be used. The requirements.txt file is used for this deployment. 
 
 * Particle Cloud
 > Once the Argon firmware has been flashed, you should be able to see the events in the log being published in the console. You can now use the in-built integrations within the Console. I utilised a webhook to send the data to the Flask app, which will dynamically update the pages. Then I integrated my Azure IoT Hub, which I'll discuss in more detail below. 
