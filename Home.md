@@ -68,6 +68,13 @@ There were a couple of systems integrated together to allow this project to work
 
 ## Physical Set-up pictures 
 This is how I had my project set up physically: 
+
 ![MicrosoftTeams-image (4)](https://github.com/zadam175/SmartSprout/assets/127597352/6439e56a-d9db-427e-910f-b3a06915a9c5)
 ![MicrosoftTeams-image (3)](https://github.com/zadam175/SmartSprout/assets/127597352/05d1a6e9-3f5b-433f-9c83-f036a402dc36)
 ![MicrosoftTeams-image (2)](https://github.com/zadam175/SmartSprout/assets/127597352/dfe8e401-f0e1-4681-856c-2ea81087463a)
+
+Once you have deployed everything, and you dont change much with the HTML/CSS, it should look something like this: 
+
+![screenshot web1](https://github.com/zadam175/SmartSprout/assets/127597352/752b00ae-7d66-49cd-8e32-f3a541809d44)
+![screenshot web2](https://github.com/zadam175/SmartSprout/assets/127597352/9a166aaf-03a4-4ee8-9ba9-6c209ff1e0db)
+![screenshot web3](https://github.com/zadam175/SmartSprout/assets/127597352/0f98a3e7-e370-4392-b7c2-f452f0b1143a)
